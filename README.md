@@ -1,4 +1,5 @@
 <img width="1891" height="863" alt="image" src="https://github.com/user-attachments/assets/faba6d93-9120-446e-8113-ac2fc603069b" />
+
 # Swipedt. - Swipe, Don't Scroll
 
 Welcome to the static demo version of Swipedt! This project showcases the frontend experience of a modern, swipe-based social media application designed to eliminate endless scrolling. 
